@@ -1,0 +1,1 @@
+Page on the camera object
