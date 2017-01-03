@@ -39,7 +39,7 @@ Type | Argument | Description
 ------------- |:-------------:|:-----:
 Camera   | camera | The camera to buffer.
 Drawable | image | The image to use.
-Quad     | quad | A quad to use with the image. (Not implemented yet!)
+Quad     | quad | A quad to use with the image.
 number   | x | X position of the sprite in the world.
 number   | y | Y position of the sprite in the world.
 number   | r | The rotation of the sprite.
@@ -55,3 +55,6 @@ Draws all the sprites in the cameras buffer with a proper drawing order. It will
 Type | Argument | Description  
 ------------- |:-------------:|:-----:
 Camera | camera | The camera's buffer to render.
+---
+PM.toScreen(cam,x,y)
+PM.toWorld(cam,x,y)
