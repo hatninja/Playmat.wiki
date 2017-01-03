@@ -10,17 +10,26 @@ number  | height | The height of the view window (in pixels) that it will render
 number  | x | The x position of the camera, in texture coordinates.
 number  | y | The y position of the camera, in texture coordinates.
 number  | r | The rotation of the camera (in radians)
-number  | zoom | The camera zoom.
+number  | zoom | How many world pixels wide your window will render.
 number  | fov | The camera's relative y-scale, it stretches based on the percentage. (e.g. 2.0 is twice as far, 0.5 is half.)
 number  | offset | The camera's center offset, it changes where the center is rendered. (0.5 is the middle of the view port, 2.0 is twice below.)
 
 ```lua
-camera = playmat.drawPlane( image, camera, ox,oy, x,y,w,h)
+camera = playmat.drawPlane( camera, image, ox,oy, x,y,w,h)
 ```
 Draws a Mode7 style plane with the camera object.
 
 Type | Argument | Description  
 ------------- |:-------------:|:-----:
+Camera   | camera | The camera to use.
+Drawable | image | The image to use.
+number   | ox | X offset of the plane (in world pixels)
+number   | oy | Y offset of the plane (in world pixels)
+number   | x | The x offset of the drawing window.
+number   | y | The y offset of the drawing window.
+number   | w | The width of the drawing window.
+number   | h | The width of the drawing window.
+
 
 ```lua
 camera = playmat.putSprite( camera, image, x,y, r, sx,sy, ...)
