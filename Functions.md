@@ -51,6 +51,7 @@ number   | sy | The y-scale (or height) the sprite (In world pixels)
 camera = PM.renderSprites(camera)
 ```
 Draws all the sprites in the cameras buffer. It will also clear the buffer after it is done.
+
 Type | Argument | Description  
 ------------- |:-------------:|:-----:
 Camera | camera | The camera's buffer to render.
