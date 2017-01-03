@@ -1,7 +1,7 @@
 ```lua
 camera = PM.newCamera( w,h, x,y, r, zoom, fov, offset )
 ```
-Returns a [Camera](wiki/Camera) object, which is used to store settings for the library's main drawing functions.
+Returns a [Camera](/wiki/Camera) object, which is used to store settings for the library's main drawing functions.
 
 Type | Argument | Description  
 ------------- |:-------------:|:-----:
