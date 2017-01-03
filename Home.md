@@ -1,1 +1,1 @@
-[Camera](/Camera)
+[Camera](wiki/Camera)
