@@ -50,7 +50,7 @@ number   | sy | The y-scale (or height) the sprite (In world pixels)
 ```lua
 camera = PM.renderSprites(camera)
 ```
-Draws all the sprites in the cameras buffer. It will also clear the buffer after it is done.
+Draws all the sprites in the cameras buffer with a proper drawing order. It will also clear the buffer after it is done.
 
 Type | Argument | Description  
 ------------- |:-------------:|:-----:
