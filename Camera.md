@@ -4,66 +4,79 @@ They are returned by `PM.newCamera()`
 
 ###Functions
 Here are all the functions that come with the camera object.
+
 ---
 ```lua
 Camera:setRotation(r)
 ```
 Sets the rotation (radians) of the camera.
+
 ---
 ```lua
 Camera:setPosition(x,y)
 ```
 Changes the location of the camera to the specified world position.
+
 ---
 ```lua
 Camera:setZoom(zoom)
 ```
 Changes how many world pixels wide the camera renders at.
+
 ---
 ```lua
 Camera:setFov(fov)
 ```
 Changes the fov of the camera. (e.g. 2.0 makes objects seem twice as far, 0.5 only half as far)
+
 ---
 ```lua
 Camera:setOffset(offset)
 ```
 Changes where the center of the camera renders. (0.5 is in the middle of the screen.)
+
 ---
 ```lua
 r = Camera:getRotation()
 ```
 Gets the rotation (in radians) of the camera.
+
 ---
 ```lua
 x,y = Camera:getPosition()
 ```
 Gets the world position of the camera.
+
 ---
 ```lua
 x = Camera:getX()
 ```
 Like Camera.getPosition() but only for the x coordinate.
+
 ---
 ```lua
 x = Camera:getY()
 ```
 Like Camera.getPosition() but only for the y coordinate.
+
 ---
 ```lua
 zoom = Camera:getZoom()
 ```
 Gets the camera zoom.
+
 ---
 ```lua
 fov = Camera:getFov()
 ```
 Gets the camera fov.
+
 ---
 ```lua
 offset = Camera:getOffset()
 ```
 Gets the camera offset.
+
 ---
 
 ###Internal Variables
@@ -72,8 +85,8 @@ Here is a layout of the internal variables if you want greater control or ease o
 
 Type | Argument | Description  
 ------------- |:-------------:|:-----:
-number | sw | The view width of the camera. This is the resolution of which the camera will render.
-number | sh | the view height of the camera.
+number | sw | The screen width of the camera.
+number | sh | the screen height of the camera.
 number | x | The x position of the camera (in world pixels)
 number | y | The y position of the camera (in world pixels)
 number | r | The r position of the camera. Changing this does not actually affect rotation.
