@@ -4,7 +4,7 @@ They are returned by `PM.newCamera()`
 
 ###Functions
 
-**Descriptions coming later**
+Descriptions coming later
 
 Camera.setRotation,  
 Camera.getRotation,  
@@ -21,5 +21,5 @@ Camera.getOffset
 
 ###Internal Variables
 
-Here is a layout of the internal variables if you want greater control!
-**Coming Soon**
+Here is a layout of the internal variables if you want greater control or ease of access!
+Coming Soon
