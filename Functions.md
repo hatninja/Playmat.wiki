@@ -13,7 +13,7 @@ number  | r | The rotation of the camera (in radians)
 number  | zoom | How many world pixels wide your window will render.
 number  | fov | The camera's relative y-scale, it stretches based on the percentage. (e.g. 2.0 is twice as far, 0.5 is half.)
 number  | offset | The camera's center offset, it changes where the center is rendered. (0.5 is the middle of the view port, 2.0 is twice below.)
-
+---
 ```lua
 camera = PM.drawPlane( camera, image, ox,oy, x,y,w,h)
 ```
@@ -29,8 +29,7 @@ number   | x | The x offset of the drawing window.
 number   | y | The y offset of the drawing window.
 number   | w | The width of the drawing window.
 number   | h | The width of the drawing window.
-
-
+---
 ```lua
 camera = PM.putSprite( camera, image, quad, x,y, r, sx,sy, ...)
 ```
@@ -47,7 +46,7 @@ number   | r | The rotation of the sprite.
 number   | sx | The x-scale (or width) the sprite (In world pixels)
 number   | sy | The y-scale (or height) the sprite (In world pixels)
 ... | ... | The rest is the same as [love.graphics.draw](https://love2d.org/wiki/love.graphics.draw)
-
+---
 ```lua
 camera = PM.renderSprites(camera)
 ```
