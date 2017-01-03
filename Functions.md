@@ -56,5 +56,25 @@ Type | Argument | Description
 ------------- |:-------------:|:-----:
 Camera | camera | The camera's buffer to render.
 ---
+```lua
 PM.toScreen(cam,x,y)
+```
+Translates world coordinates to screen coordinates.
+
+Type | Argument | Description
+------------- |:-------------:|:-----:
+Camera | camera | The camera settings to use.
+number | x | The world x coordinate.
+number | y | The world y coordinate.
+---
+```lua
 PM.toWorld(cam,x,y)
+```
+Translates screen coordinates to world coordinates. Good for mouse gameplay.
+
+Type | Argument | Description  
+------------- |:-------------:|:-----:
+Camera | camera | The camera settings to use.
+number | x | The screen x coordinate.
+number | y | The screen y coordinate.
+
