@@ -1,2 +1,4 @@
-[Camera](wiki/Camera)
+Welcome to the Playmat wiki
+
+[Camera](wiki/Camera)  
 [Functions](wiki/Functions)
