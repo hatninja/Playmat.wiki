@@ -1,4 +1,4 @@
 Welcome to the Playmat wiki
 
-[Functions](wiki/Functions)
+[Functions](wiki/Functions)  
 [Camera](wiki/Camera)  
