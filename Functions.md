@@ -12,7 +12,7 @@ number  | y | The y position of the camera, in texture coordinates.
 number  | r | The rotation of the camera (in radians)
 number  | zoom | How many world pixels wide your window will render.
 number  | fov | The camera's relative y-scale, it stretches based on the percentage. (e.g. 2.0 is twice as far, 0.5 is half.)
-number  | offset | The camera's center offset, it changes where the center is rendered. (0.5 is the middle of the view port, 2.0 is twice below.)
+number  | offset | The camera's origin offset, it changes where the center is rendered. (0.5 is the middle of the view port, 2.0 is twice below.)
 ---
 ```lua
 camera = PM.drawPlane( camera, image, ox,oy, x,y,w,h)
