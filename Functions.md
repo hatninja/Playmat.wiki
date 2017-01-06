@@ -26,10 +26,6 @@ Drawable | image | The image to use.
 number   | ox | X offset of the plane (in world pixels)
 number   | oy | Y offset of the plane (in world pixels)
 boolean  | wrap | If on, the plane will wrap and draw indefinitely. It is off by default.
-number   | x | The x offset of the drawing window.
-number   | y | The y offset of the drawing window.
-number   | w | The width of the drawing window.
-number   | h | The width of the drawing window.
 ---
 ```lua
 camera = PM.putSprite( camera, image, quad, x,y, r, sx,sy, ...)
