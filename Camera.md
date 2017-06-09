@@ -1,8 +1,8 @@
-##Camera
-Cameras contain the all the data needed for rendering and makes rendering much easier to manage.
+## Camera
+Cameras contain the all the data needed for the shader to render planes. And also helps to render sprites much easier.
 They are returned by `PM.newCamera()`
 
-###Functions
+### Functions
 Here are all the functions that come with the camera object.
 
 ---
@@ -97,5 +97,6 @@ number | x1 | Part of the 2x2 rotation matrix, this is the first indice.
 number | y1 | Part of the 2x2 rotation matrix, this is the second indice.
 number | x2 | Part of the 2x2 rotation matrix, this is the third indice.
 number | y2 | Part of the 2x2 rotation matrix, this is the fourth indice.
+table  | buffer | Holds the buffer for sprites.
 Canvas | rendercanvas | The canvas used to render the shader.
-Canvas | canvas | Where the shader is rendered to, this is what gets drawn.
+Canvas | canvas | Where the shader is rendered to, this is what gets drawn. (Deprecated.)
