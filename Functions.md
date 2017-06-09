@@ -15,7 +15,7 @@ number  | fov | The camera's relative y-scale, it stretches based on the percent
 number  | offset | The camera's origin offset, it changes where the center is rendered. (0.5 is the middle of the view port, 2.0 is twice below.)
 ---
 ```lua
-camera = PM.drawPlane( camera, image, ox,oy, x,y,w,h)
+camera = PM.drawPlane( camera, image, ox,oy, sx,sy, wrap)
 ```
 Draws a Mode7 style plane with the camera object.
 
@@ -25,10 +25,12 @@ Camera   | camera | The camera to use.
 Drawable | image | The image to use.
 number   | ox | X offset of the plane (in world pixels)
 number   | oy | Y offset of the plane (in world pixels)
+number   | sx | The X-Scale that the plane will draw with. Default is 1.
+number   | sy | The Y-Scale that the plane will draw with. Default is 1.
 boolean  | wrap | If on, the plane will wrap and draw indefinitely. It is off by default.
 ---
 ```lua
-camera = PM.putSprite( camera, image, quad, x,y, r, sx,sy, ...)
+camera = PM.placeSprite( camera, image, quad, x,y, r, sx,sy, ...)
 ```
 Buffers a sprite to draw.
 
@@ -47,7 +49,7 @@ number   | sy | The y-scale (or height) the sprite (In world pixels)
 ```lua
 camera = PM.renderSprites(camera)
 ```
-Draws all the sprites in the cameras buffer with a proper drawing order. It will also clear the buffer after it is done.
+Draws all the sprites in the camera's buffer with a proper drawing order. It will also clear the buffer after it is done.
 
 Type | Argument | Description  
 ------------- |:-------------:|:-----:
