@@ -17,7 +17,7 @@ number  | offset | The camera's origin offset, it changes where the center is re
 ```lua
 camera = PM.drawPlane( camera, image, ox,oy, sx,sy, wrap)
 ```
-Draws a Mode7 style plane with the camera object.
+Draws a Mode7 style plane with the camera object. Planes are very expensive, so it is recommended that you use only a couple at a time.
 
 Type | Argument | Description  
 ------------- |:-------------:|:-----:
@@ -42,14 +42,14 @@ Quad     | quad | A quad to use with the image.
 number   | x | X position of the sprite in the world.
 number   | y | Y position of the sprite in the world.
 number   | r | The rotation of the sprite.
-number   | sx | The x-scale (or width) the sprite (In world pixels)
-number   | sy | The y-scale (or height) the sprite (In world pixels)
+number   | sx | The width of the sprite (In world pixels)
+number   | sy | The height of the sprite (In world pixels)
 ... | ... | The rest is the same as [love.graphics.draw](https://love2d.org/wiki/love.graphics.draw)
 ---
 ```lua
 camera = PM.renderSprites(camera)
 ```
-Draws all the sprites in the camera's buffer with a proper drawing order. It will also clear the buffer after it is done.
+Draws all the sprites in the camera's buffer in proper order. It will also clear the buffer after it is done.
 
 Type | Argument | Description  
 ------------- |:-------------:|:-----:
